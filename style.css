@@ -1,0 +1,109 @@
+/* GLOBAL SETTINGS */
+html {
+  scroll-behavior: smooth;
+}
+
+section, header {
+  scroll-margin-top: 80px;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #b5b5b5;
+  color: #111;
+}
+
+/* NAVBAR */
+.navbar {
+  background-color: #111;
+}
+
+.navbar-brand, 
+.nav-link {
+  color: #f5f5f5 !important;
+}
+
+.nav-link:hover {
+  color: #e63946 !important;
+}
+
+.hero-content {
+  background-color: rgba(0, 0, 0, 0.75);
+}
+
+/* BUTTONS */
+.btn-custom {
+  background-color: #e63946;
+  color: white;
+  border: none;
+  transition: background 0.3s ease;
+}
+
+.btn-custom:hover {
+  background-color: #d62828;
+}
+
+.about-section {
+  background-color: #f8f9fa;
+  color: #111;
+  padding: 5rem 0;
+}
+
+.about-text {
+  max-width: 700px;
+}
+
+.releases-section {
+  background-color: #111;
+  padding: 5rem 0;
+}
+
+.events-section {
+  background-color: #f8f9fa;
+  padding: 5rem 0;
+}
+
+
+.contact-section {
+  background-color: #222;
+  padding: 5rem 0;
+}
+
+footer {
+  background-color: #111;
+  color: #ccc;
+  text-align: center;
+  padding: 1rem 0;
+}
+
+.events-section img {
+  transition: transform 0.4s ease, box-shadow 0.4s ease, filter 0.4s ease;
+  cursor: pointer;
+}
+
+/* Hover effect: zoom in slightly, brighten, and add soft shadow */
+.events-section img:hover {
+  transform: scale(1.05);
+  filter: brightness(1.1);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+.navbar {
+  background-color: #111;
+}
+
+.navbar-brand img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+
+.navbar-brand span {
+  font-size: 1.25rem;
+  color: #f5f5f5;
+}
+
+.navbar-brand span:hover {
+  color: #e63946; /* your brand red */
+  transition: color 0.3s ease;
+}
+
